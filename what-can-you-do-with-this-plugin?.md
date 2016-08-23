@@ -1,5 +1,3 @@
-#what can you do with this plugin?
-
 - you can set a interval when crates drop
 - the crates won't drop in worldguard regions
 - the crates can be protected against other players
