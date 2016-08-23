@@ -24,6 +24,6 @@ however for ops the issue is that they got build permissions everywhere.
 for this we inject a new worldguard flag specially for ManCo :)
 
 just add this flag within a worldguard region:
-/region add flag crate-flag deny or /region add flag crate-flag allow
+- "/region add flag <region> crate-flag deny" or "/region add flag <region> crate-flag allow"
 
 in this case you can also just allow crate drops for all players in a certain region.
